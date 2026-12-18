@@ -1,0 +1,12 @@
+潮汐线  /  TIDELINE
+
+配乐源自约翰·塞巴斯蒂安·巴赫《平均律键盘曲集》第一卷《C 大调前奏曲》BWV 846。
+参照 Franz Kroll 编订的《巴赫协会全集》第十四卷，莱比锡，Breitkopf und Härtel，1866 年。
+游戏选用前奏曲的分解和弦段落，调整音区、速度、时值和音色，循环播放。
+所有声音均由游戏实时合成。没有使用录音采样。
+
+J. S. Bach (1685–1750), Prelude in C major, BWV 846, Book I.
+Bach-Gesellschaft Ausgabe, Vol. 14, ed. Franz Kroll, 1866. Public domain.
+Electronic arrangement of the arpeggiated opening, with octave doubling
+and adaptive tempo, register, envelopes and timbre.
+https://imslp.org/wiki/Prelude_and_Fugue_in_C_major,_BWV_846_(Bach,_Johann_Sebastian)
